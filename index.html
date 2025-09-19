@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>Personal-Portfolio</title>
+</head>
+
+<body>
+    <!-- ====Header Section==== -->
+    <header id="home" class="home">
+        <!-- Navigation Bar -->
+        <!-- Checkbox used for Hamburgur Menu Functioning -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="toggle-btn">&#9776;</label>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <label for="menu-toggle" class="overlay"></label>
+
+        <!-- Profile Avatar -->
+        <figure>
+            <img src="./images/profile_avatar.jpg" alt="Profile-Avatar" width="200" />
+        </figure>
+
+        <!-- Profile Name and Tagline -->
+
+        <h1><span class="red-letter">S</span>hikesh <span class="red-letter">J</span>ayan</h1>
+        <p>Full Stack Web Developer</p>
+    </header>
+    <!-- Main Contents -->
+    <main>
+        <!-- ====About Me Section==== -->
+        <section id="about">
+            <h3>About Me</h3>
+            <p>
+                I'm a Full Stack Web Developer with a strong passion for building scalable, efficient, and user-friendly
+                web applications.Skilled in both front-end and back-end technologies, I enjoy turning complex problems
+                into simple, elegant solutions.On the front end, I work with HTML, CSS, JavaScript, and modern
+                frameworks like React to create responsive and engaging interfaces. On the back end, I'm experienced in
+                Node.js, Express, and databases such as MongoDB and SQL, ensuring smooth functionality and reliable
+                performance. Beyond coding, I value clean architecture, collaboration, and continuous learning. Whether
+                it's designing intuitive UIs, optimizing APIs, or deploying apps to the cloud, I strive to deliver
+                high-quality solutions that make a real impact.
+            </p>
+
+            <!-- ====Skills Section -->
+
+            <section class="skills">
+                <h3>Skills</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>MongoDB</li>
+                    <li>Express.js</li>
+                    <li>React.js</li>
+                    <li>Node.js</li>
+                </ul>
+                <ol>
+                    <li><img src="images/html.svg" alt="Icon of HTML"></li>
+                    <li><img src="images/css3.svg" alt="Icon of CSS"></li>
+                    <li><img src="images/javascript.svg" alt="Icon of JavaScript"></li>
+                    <li><img src="images/mongodb.png" alt="Icon of MongoDB"></li>
+                    <li><img src="images/express-js.svg" alt="Icon of ExpressJS"></li>
+                    <li><img src="images/react.svg" alt="Icon of ReactJS"></li>
+                    <li><img src="images/nodejs.svg" alt="Icon of NodeJS"></li>
+                </ol>
+            </section>
+        </section>
+        <!-- ====Projects Section==== -->
+        <section id="projects">
+            <h3>Projects</h3>
+            <section class="works">
+                <article class="project-one">
+                    <!-- Website Project -->
+                    <h5>Project-1: Personal Website</h5>
+                    <p>
+                        I designed and developed my personal portfolio website using HTML,CSS, and JavaScript. The site
+                        is fully responsive, includessmooth animations, and features an interactive contact form,making
+                        it both engaging and easy to navigate on any device.
+                    </p>
+                    <figure>
+                        <a href="./images/website_enlarge.png" target="_self">
+                            <img src="./images/website.png" alt="Demo of Personal Website Project" width="150" />
+                            <figcaption class="fig">Demo of Personal Website Project</figcaption>
+                        </a>
+                    </figure>
+                </article>
+                <article class="project-two">
+                    <!-- To-do-list Project -->
+                    <h5>Project-2: To-do-list App</h5>
+                    <p>
+                        Built a simple to-do list web app with HTML, CSS, and JavaScript.
+                        <br />Users can add, edit, and delete tasks, with changes saved in
+                        local storage for persistence.
+                    </p>
+                    <figure>
+                        <a href="./images/todoapp_enlarge.png">
+                            <img src="./images/todoapp.png" alt="Demo of To-do-list App Project" width="150" />
+                            <figcaption>Demo of To-do-list App Project</figcaption>
+                        </a>
+                    </figure>
+                </article>
+                <article class="project-three">
+                    <!-- Weather App Project -->
+                    <h5>Project-3: Weather App</h5>
+                    <p>
+                        Created a weather forecast app using JavaScript and a public API.
+                        <br />It allows users to search for a city and view real-time
+                        weather details in a clean, responsive design.
+                    </p>
+                    <figure>
+                        <a href="./images/weatherapp_enlarge.png" target="_self">
+                            <img src="./images/weatherapp.png" alt="Demo of Weather App Project" width="150" />
+                            <figcaption>Demo of Weather App Project</figcaption>
+                        </a>
+                    </figure>
+                </article>
+            </section>
+        </section>
+
+        <div id="contact" class="contact-section">
+            <!-- ====Contact Form==== -->
+            <section class="contact-me">
+                <h3>Contact Me</h3>
+                <form>
+                    <table>
+                        <tr class="rows">
+                            <td><label for="fname">Full Name</label></td>
+                            <td><input type="text" id="fname" name="fname" placeholder="John Issac" minlength="3"
+                                    maxlength="30" required></td>
+                        </tr>
+                        <tr class="rows">
+                            <td><label for="email">Email</label></td>
+                            <td><input type="email" id="email" name="email" placeholder="address@domain.com" required>
+                            </td>
+                        </tr>
+                        <tr class="rows">
+                            <td><label for="subject">Subject</label></td>
+                            <td><input name="subject" id="subject" minlength="5" maxlength="10"></input></td>
+                        </tr>
+                        <tr class="rows">
+                            <td><label for="message">Message</label></td>
+                            <td><textarea name="message" id="message" rows="3" cols="20" minlength="10"
+                                    maxlength="150"></textarea></td>
+                        </tr>
+                        <tr class="buttons">
+                            <td><button type="reset">Reset</button></td>
+                            <td>
+                                <button type="submit">Submit</button>
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </section>
+            <!-- ====Contact Details==== -->
+            <section class="contact">
+                <h3>Contact</h3>
+                <table class="contact-info">
+                    <tr class="rows-two">
+                        <td>
+                            <P class="icon">
+                                <img src="images/email.png" alt="Icon of Email">
+                                <a href="https://mail.google.com/" target="_blank">shikeshjayan@gmail.com </a>
+                            </P>
+                        </td>
+                        <td>
+                            <p class="icon"><img src="images/phone.png" alt="Icon of Phone">+91 859-873-8123</p>
+                        </td>
+                    </tr>
+                    <tr class="rows-two">
+
+                    </tr>
+
+                    <tr class="rows-two">
+                        <td>
+                            <p>
+
+                                <a id="linkedin" href="https://www.linkedin.com/" target="_blank">
+                                    <img style="cursor: pointer;" id="linkedin" src="images/linkedin.png"
+                                        alt="Icon of LinkedIn">
+                                </a>
+                            </p>
+                        </td>
+                        <td>
+                            <p>
+
+                                <a href="https://github.com/" target="_blank"><img src="images/github.png"
+                                        alt="Icon of Github"></a>
+                            </p>
+                        </td>
+
+                        <td>
+                            <p>
+
+                                <a href="https://www.instagram.com/" target="_blank"><img src="images/instagram.png"
+                                        alt="Icon of Instagram"></a>
+                            </p>
+                        </td>
+
+                        <td>
+                            <p>
+
+                                <a href="https://www.whatsapp.com/" target="_blank"><img src="images/whatsapp.png"
+                                        alt="Icon of Whatsapp"></a>
+                            </p>
+                        </td>
+
+                        <td>
+                            <p>
+
+                                <a href="https://x.com/" target="_blank"><img src="images/x.png" alt="Icon of X"></a>
+                            </p>
+                        </td>
+                        <td>
+                            <p>
+
+                                <a href="https://www.facebook.com/" target="_blank"><img src="images/facebook.png"
+                                        alt="Icon of facebook"></a>
+                            </p>
+                        </td>
+
+
+                    </tr>
+                </table>
+
+            </section>
+
+        </div>
+    </main>
+    <!-- ====Footer Section==== -->
+    <footer>
+        <p>&copy;2025 Shikesh Jayan. All rights reserved.</p>
+        <!-- Back to Top -->
+        <p class="footer">
+            <img id="home" src="images/up-squared.png" alt="Icon of UP Arrow">
+            <a href="#home">Back to Top</a>
+        </p>
+    </footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- #SJP07 -->
